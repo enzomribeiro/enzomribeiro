@@ -1,16 +1,40 @@
-## Hi there 👋
+# Enzo Ribeiro Martin
 
-<!--
-**enzomribeiro/enzomribeiro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou **Enzo**, tenho **16 anos** e sou estudante de **Desenvolvimento de Sistemas**. 
+Tenho formação técnica em **Hardware** e **Robótica**, e atualmente estou me aprofundando em desenvolvimento web, programação e boas práticas de software.
 
-Here are some ideas to get you started:
+Meu foco principal é aprender, criar projetos reais e evoluir constantemente como desenvolvedor.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tecnologias que estudo e utilizo
+
+### **Linguagens**
+
+* Python
+* HTML
+* CSS
+* JavaScript
+* C (Arduino)
+
+### **Ferramentas & Tecnologias**
+
+* Git & GitHub
+* Linux
+* VS Code
+* MySQL
+* APIs REST
+
+---
+
+## 📊 Minhas estatísticas do GitHub
+
+### 🔥 **Stats Gerais**
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=enzomribeiro\&show_icons=true\&theme=tokyonight)
+
+### 🧠 **Linguagens Mais Usadas**
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=enzomribeiro\&layout=compact\&theme=tokyonight)
+
+
