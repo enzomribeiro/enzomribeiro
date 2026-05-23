@@ -1,6 +1,6 @@
 # Enzo Ribeiro Martin
 
-Sou **Enzo**, tenho **16 anos** e sou estudante de **Desenvolvimento de Sistemas**. 
+Sou **Enzo**, tenho **17 anos** e sou estudante de **Desenvolvimento de Sistemas**. 
 Tenho formação técnica em **Hardware** e **Robótica**, e atualmente estou me aprofundando em desenvolvimento web, programação e boas práticas de software.
 
 Meu foco principal é aprender, criar projetos reais e evoluir constantemente como desenvolvedor.
